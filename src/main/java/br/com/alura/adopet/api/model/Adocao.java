@@ -112,4 +112,5 @@ public class Adocao {
     public void setJustificativaStatus(String justificativaStatus) {
         this.justificativaStatus = justificativaStatus;
     }
+
 }
